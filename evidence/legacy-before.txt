@@ -1,0 +1,13 @@
+HEAD 3c85041 | before | v24.22.1 | server/data.db chưa tồn tại
+PORT=15261 node server/index.js (DB_PATH unset)
+App listening on port 15261
+GET /api/health  -> 200 {"ok":true}
+SQLite file ID = 281474977905722
+PRAGMA table_info(bookings): id INTEGER, room_id INTEGER, owner TEXT, title TEXT, date TEXT, start_time TEXT, end_time TEXT, status TEXT, series_id TEXT
+Số dòng ban đầu: 3
+POST /api/bookings {"roomId":2,"owner":"Nam","title":"Kế hoạch tháng 1","date":"2027-01-11","startTime":"10:00","endTime":"11:00"} -> 201 {"ok":true}
+SELECT * FROM bookings ORDER BY id: [{"id":1,"room_id":1,"owner":"Nam","title":"Họp nhóm tuần","date":"2026-12-14","start_time":"09:00","end_time":"10:00","status":"booked","series_id":null},{"id":2,"room_id":3,"owner":"Nam","title":"Demo cho khách","date":"2026-12-15","start_time":"14:00","end_time":"15:30","status":"booked","series_id":null},{"id":3,"room_id":2,"owner":"Hà","title":"Phỏng vấn","date":"2026-12-14","start_time":"13:30","end_time":"14:30","status":"booked","series_id":null},{"id":4,"room_id":2,"owner":"Nam","title":"Kế hoạch tháng 1","date":"2027-01-11","start_time":"10:00","end_time":"11:00","status":"booked","series_id":null}]
+GET /api/bookings?owner=Nam  -> 200 [{"id":1,"roomId":1,"roomName":"Phòng Sen","owner":"Nam","title":"Họp nhóm tuần","date":"2026-12-14","startTime":"09:00","endTime":"10:00","status":"booked","seriesId":null},{"id":2,"roomId":3,"roomName":"Phòng Mai","owner":"Nam","title":"Demo cho khách","date":"2026-12-15","startTime":"14:00","endTime":"15:30","status":"booked","seriesId":null},{"id":4,"roomId":2,"roomName":"Phòng Trúc","owner":"Nam","title":"Kế hoạch tháng 1","date":"2027-01-11","startTime":"10:00","endTime":"11:00","status":"booked","seriesId":null}]
+Web: legacy-before.png Kế hoạch tháng 1 |  | Phòng Trúc |  | 11/01/2027 · 10:00–11:00 |  | Đã đặt | Hủy lịch
+PASS: before
+Server stopped.
