@@ -1,8 +1,0 @@
-160.0.8195.44 · https://dat-phong-hop-cntt2-s12-huy.huy-quang-5313.chatgpt.site
-AC1 OK · 02/03 10:00–11:00, 09/03 09:00–10:00, giữ chuỗi sau tải lại.
-AC2 OK · Phòng Sen hiển thị 10:00–11:00, đặt lại 09:00–10:00 thành công.
-AC3 OK · 409, giữ giờ cả hai lịch sau tải lại.
-AC4 OK · 409 cho lịch đã qua, giữ 09:00–10:00.
-AC5 OK · tab B hủy, tab A lưu nhận 409. Sau tải lại vẫn Đã hủy, không còn Đổi giờ.
-AC6 OK · 375 × 812, không tràn. 400 khi giờ bằng nhau. Quay lại không lưu.
-AC7 OK · dùng lại giờ lịch đã hủy rồi dời 30 phút, còn 13:30–14:30 sau tải lại.
