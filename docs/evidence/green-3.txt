@@ -1,0 +1,36 @@
+
+> test
+> node --test
+
+✔ DB mới có cột attendees và giữ số người đã ghi khi khởi động lại (349.3865ms)
+✔ DB cũ giữ lịch và mã chuỗi, số người là NULL, vẫn xem và hủy được (169.7713ms)
+✔ đặt được một lịch hợp lệ (190.5823ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (3.8427ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (11.5693ms)
+✔ hai lịch liền kề đều được nhận (12.5468ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (11.7805ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (7.299ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (14.8329ms)
+✔ hủy lịch không tồn tại trả 404 (2.4292ms)
+✔ hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt" (10.4693ms)
+✔ chặn mọi kiểu chồng giờ, cho phép sát giờ và giao với chính lịch đang đổi (251.0016ms)
+✔ chỉ chặn lịch đang đặt cùng ngày và phòng, cho đổi sau khi lịch chặn bị hủy (238.0959ms)
+✔ hai yêu cầu đổi vào cùng giờ trống chỉ một yêu cầu được nhận (217.092ms)
+✔ máy chủ UTC từ chối đúng phút bắt đầu cũ theo giờ Việt Nam (224.7246ms)
+✔ giờ mới phải sau phút hiện tại ở Việt Nam, chấp nhận muộn hơn một phút (222.9844ms)
+✔ đổi đúng một buổi, giữ mã chuỗi, mở lại giờ cũ và chặn đặt vào giờ mới (247.3681ms)
+✔ từ chối giờ thiếu, sai định dạng hoặc kết thúc không sau bắt đầu (228.5208ms)
+✔ từ chối đổi giờ khi lịch đã bị hủy ở tab khác (195.9068ms)
+✔ từ chối đổi giờ lịch đã bắt đầu hoặc đã qua (214.3499ms)
+✔ không sửa lịch của người khác từ Lịch của tôi (212.5849ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1235.606
+
+$ git diff HEAD -- tests
+$ git status --short -- tests

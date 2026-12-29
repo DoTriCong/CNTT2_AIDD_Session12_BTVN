@@ -1,0 +1,71 @@
+
+> test
+> node --test
+
+✔ DB mới có cột attendees và giữ số người đã ghi khi khởi động lại (360.5741ms)
+✔ DB cũ giữ lịch và mã chuỗi, số người là NULL, vẫn xem và hủy được (186.9289ms)
+✔ đặt được một lịch hợp lệ (198.8863ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (3.5603ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (10.8771ms)
+✔ hai lịch liền kề đều được nhận (15.2024ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (14.8023ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (9.3626ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (17.7466ms)
+✔ hủy lịch không tồn tại trả 404 (3.0301ms)
+✔ hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt" (10.4805ms)
+✔ chặn mọi kiểu chồng giờ, cho phép sát giờ và giao với chính lịch đang đổi (278.3522ms)
+✔ chỉ chặn lịch đang đặt cùng ngày và phòng, cho đổi sau khi lịch chặn bị hủy (184.9085ms)
+✔ hai yêu cầu đổi vào cùng giờ trống chỉ một yêu cầu được nhận (170.1322ms)
+✖ máy chủ UTC từ chối đúng phút bắt đầu cũ theo giờ Việt Nam (241.1776ms)
+✖ giờ mới phải sau phút hiện tại ở Việt Nam, chấp nhận muộn hơn một phút (169.5814ms)
+✔ đổi đúng một buổi, giữ mã chuỗi, mở lại giờ cũ và chặn đặt vào giờ mới (258.8183ms)
+✔ từ chối giờ thiếu, sai định dạng hoặc kết thúc không sau bắt đầu (180.914ms)
+✔ từ chối đổi giờ khi lịch đã bị hủy ở tab khác (152.8408ms)
+✔ từ chối đổi giờ lịch đã bắt đầu hoặc đã qua (147.9331ms)
+✔ không sửa lịch của người khác từ Lịch của tôi (158.0042ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 19
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1040.1606
+
+✖ failing tests:
+
+test at tests\reschedule-timezone.test.js:24:1
+✖ máy chủ UTC từ chối đúng phút bắt đầu cũ theo giờ Việt Nam (241.1776ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///D:/AI%20Driven/Session12/Ex1/homework-session-12/tests/reschedule-timezone.test.js:27:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\reschedule-timezone.test.js:32:1
+✖ giờ mới phải sau phút hiện tại ở Việt Nam, chấp nhận muộn hơn một phút (169.5814ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///D:/AI%20Driven/Session12/Ex1/homework-session-12/tests/reschedule-timezone.test.js:36:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
