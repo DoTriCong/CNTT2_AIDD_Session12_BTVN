@@ -1,0 +1,23 @@
+
+> test
+> node --test
+
+✔ DB mới có cột attendees và giữ số người đã ghi khi khởi động lại (219.428ms)
+✔ DB cũ giữ lịch và mã chuỗi, số người là NULL, vẫn xem và hủy được (103.5905ms)
+✔ đặt được một lịch hợp lệ (116.1928ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (2.4204ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (8.0692ms)
+✔ hai lịch liền kề đều được nhận (11.3323ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (8.4655ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (4.5436ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (11.0265ms)
+✔ hủy lịch không tồn tại trả 404 (1.4717ms)
+✔ hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt" (6.9446ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 398.8851

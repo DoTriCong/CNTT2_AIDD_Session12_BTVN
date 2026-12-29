@@ -1,0 +1,11 @@
+node_modules/
+dist/
+server/*.db
+*.db-*
+.checks/
+.idea/
+.env
+.env.*
+.wrangler/
+.dev.vars*
+outputs/
